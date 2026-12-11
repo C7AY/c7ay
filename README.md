@@ -1,5 +1,3 @@
-
-<br clear="left"/>
 <p align="left">
   <a href="https://c7ay.github.io/ReleasesStats/?user=c7ay">
     <img align="left" src="https://releasesstats.vercel.app/api/card?user=c7ay&theme=dark&accent=blue&lang=en" alt="Releases • c7ay" />
