@@ -6,7 +6,7 @@
     <img src="https://releasesstats.vercel.app/api/card?user=c7ay&view=mini&pick=top1&theme=dark&lang=en" alt="Top #1 Repo" />
   </a><br/>
   <a href="https://releasesstats.vercel.app/api/card?user=c7ay&pick=latest&go=1">
-    <img src="https://your-project.vercel.app/api/card?user=c7ay&view=mini&pick=latest&theme=dark&lang=en" alt="Latest Release" />
+    <img src="https://releasesstats.vercel.app/api/card?user=c7ay&view=mini&pick=latest&theme=dark&lang=en" alt="Latest Release" />
   </a><br/>
   <a href="https://releasesstats.vercel.app/api/card?user=c7ay&pick=top2&go=1">
     <img src="https://releasesstats.vercel.app/api/card?user=c7ay&view=mini&pick=top2&theme=dark&lang=en" alt="Top #2 Repo" />
